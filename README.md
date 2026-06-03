@@ -98,3 +98,7 @@ Para hospedar este projeto gratuitamente no **Render**, siga os passos abaixo:
 5. Clique em **Deploy Web Service**.
 
 > **Nota:** Por ser uma aplicação de visão computacional executada no Render (plano gratuito), a versão nano do YOLO (`yolov8n.pt`) foi escolhida estrategicamente para se adequar aos limites de memória RAM da plataforma.
+
+
+#AUTORES
+Maria Eduarda dos Santos Vicente
